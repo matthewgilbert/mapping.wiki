@@ -16,7 +16,7 @@ pip install cvxpy
 ## Test PyPI
 - Bump `__version__` and append `-dev` in `_version.py`
 - Test submission to PyPI: `python setup.py sdist upload -r pypitest`
-- Pip install package into conda environment, e.g. `pip install -i https://testpypi.python.org/pypi mapping==0.1-dev`
+- Pip install package into conda environment, e.g. `pip install -i https://testpypi.python.org/pypi mapping`
 - Remove `-dev` from `__version__` in `_version.py`
 - Commit: `git commit -m 'Updated _version.py for upcoming release'`
 
