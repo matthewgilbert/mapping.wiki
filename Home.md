@@ -29,4 +29,4 @@ pip install cvxpy
 - Release to PyPI: 
 
 ## PyPI submission
-- `python setup.py sdist upload -r pypi`
+- Done automatically by TravisCI on a tag
